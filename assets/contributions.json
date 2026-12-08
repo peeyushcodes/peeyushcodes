@@ -4,7 +4,7 @@
     "current_streak": 0,
     "longest_streak": 0,
     "busiest_day_of_week": "Mon",
-    "fetched_at": "2026-12-07T16:39:19.303789Z"
+    "fetched_at": "2026-12-08T16:12:30.548510Z"
   },
   "days": [
     {
@@ -1834,6 +1834,11 @@
     },
     {
       "date": "2026-12-07",
+      "count": 0,
+      "level": 1
+    },
+    {
+      "date": "2026-12-08",
       "count": 0,
       "level": 0
     }
